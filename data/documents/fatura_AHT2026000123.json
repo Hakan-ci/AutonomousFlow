@@ -1,0 +1,16 @@
+{
+  "kind": "invoice",
+  "title": "FATURA",
+  "supplier": "Ahmet Toptan Gıda ve Temizlik Ltd. Şti.",
+  "supplier_tax_no": "0123456789",
+  "doc_no": "AHT2026000123",
+  "date": "demo günü",
+  "lines": [
+    {"name": "DET. MATİK 4KG LMN", "qty": 20, "unit": "KOLİ", "unit_price": 940.0, "line_total": 18800.0}
+  ],
+  "subtotal": 18800.0,
+  "kdv_rate": 20,
+  "kdv": 3760.0,
+  "total": 22560.0,
+  "note": "Sentetik demo belgesi"
+}

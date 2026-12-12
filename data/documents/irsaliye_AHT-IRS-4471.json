@@ -1,0 +1,11 @@
+{
+  "kind": "waybill",
+  "title": "SEVK İRSALİYESİ",
+  "supplier": "Ahmet Toptan Gıda ve Temizlik Ltd. Şti.",
+  "doc_no": "AHT-IRS-4471",
+  "date": "demo günü",
+  "lines": [
+    {"name": "Matik Deterjan 4 kg Limon", "qty": 18, "unit": "koli"}
+  ],
+  "note": "Fiyatsız irsaliye — sentetik demo belgesi"
+}

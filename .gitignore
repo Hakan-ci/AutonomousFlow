@@ -1,0 +1,4 @@
+data/autonomousflow.db
+__pycache__/
+*.pyc
+.env

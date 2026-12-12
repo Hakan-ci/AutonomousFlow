@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Demo faturası — AHT2026000123</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; color: #111; margin: 0; padding: 32px; }
+  .page { max-width: 760px; margin: 0 auto; border: 2px solid #111; padding: 24px; }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  h1 { margin: 0; font-size: 30px; letter-spacing: 2px; }
+  .seller b { font-size: 17px; }
+  .meta td { padding: 2px 8px 2px 0; }
+  table.items { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 15px; }
+  table.items th, table.items td { border: 1px solid #111; padding: 8px; }
+  table.items th { background: #eee; }
+  .num { text-align: right; }
+  .totals { margin-left: auto; margin-top: 12px; font-size: 15px; }
+  .totals td { padding: 3px 8px; }
+  .foot { margin-top: 28px; font-size: 11px; color: #555; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top">
+    <div class="seller">
+      <b>Ahmet Toptan Gıda ve Temizlik Ltd. Şti.</b><br>
+      Demo Mah. Örnek Cad. No: 12, İstanbul<br>
+      Vergi No: 0123456789
+    </div>
+    <div>
+      <h1>FATURA</h1>
+      <table class="meta">
+        <tr><td>Fatura No:</td><td><b>AHT2026000123</b></td></tr>
+        <tr><td>Tarih:</td><td id="d"></td></tr>
+      </table>
+    </div>
+  </div>
+  <p><b>Sayın:</b> Mehmet Bey Market — Örnek Sok. No: 5, İstanbul</p>
+  <table class="items">
+    <tr><th>Mal / Hizmet</th><th>Miktar</th><th>Birim</th><th>Birim Fiyat</th><th>Tutar</th></tr>
+    <tr><td>DET. MATİK 4KG LMN</td><td class="num">20</td><td>KOLİ</td><td class="num">940,00 TL</td><td class="num">18.800,00 TL</td></tr>
+  </table>
+  <table class="totals">
+    <tr><td>Ara Toplam:</td><td class="num">18.800,00 TL</td></tr>
+    <tr><td>KDV (%20):</td><td class="num">3.760,00 TL</td></tr>
+    <tr><td><b>Genel Toplam:</b></td><td class="num"><b>22.560,00 TL</b></td></tr>
+  </table>
+  <div class="foot">Hackathon demo belgesi — sentetik veridir, gerçek bir işlem değildir.</div>
+</div>
+<script>document.getElementById("d").textContent = new Date().toLocaleDateString("tr-TR");</script>
+</body>
+</html>

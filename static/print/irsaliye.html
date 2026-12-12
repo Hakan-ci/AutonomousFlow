@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Demo irsaliyesi — AHT-IRS-4471</title>
+<style>
+  body { font-family: "Courier New", monospace; color: #111; margin: 0; padding: 32px; }
+  .page { max-width: 760px; margin: 0 auto; border: 2px solid #111; padding: 24px; }
+  .top { display: flex; justify-content: space-between; }
+  h1 { margin: 0; font-size: 26px; }
+  table.items { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 16px; }
+  table.items th, table.items td { border: 1px solid #111; padding: 9px; }
+  .num { text-align: right; }
+  .sign { display: flex; justify-content: space-between; margin-top: 50px; }
+  .sign div { border-top: 1px solid #111; width: 40%; text-align: center; padding-top: 4px; font-size: 13px; }
+  .foot { margin-top: 24px; font-size: 11px; color: #555; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top">
+    <div>
+      <b>Ahmet Toptan Gıda ve Temizlik Ltd. Şti.</b><br>
+      Demo Mah. Örnek Cad. No: 12, İstanbul<br>
+      Vergi No: 0123456789
+    </div>
+    <div>
+      <h1>SEVK İRSALİYESİ</h1>
+      İrsaliye No: <b>AHT-IRS-4471</b><br>
+      Sevk Tarihi: <span id="d"></span>
+    </div>
+  </div>
+  <p><b>Teslim Alan:</b> Mehmet Bey Market — Örnek Sok. No: 5, İstanbul</p>
+  <table class="items">
+    <tr><th>Sıra</th><th>Malın Cinsi</th><th>Miktar</th><th>Birim</th></tr>
+    <tr><td>1</td><td>Matik Deterjan 4 kg Limon</td><td class="num">18</td><td>koli</td></tr>
+  </table>
+  <div class="sign"><div>Teslim Eden</div><div>Teslim Alan</div></div>
+  <div class="foot">Hackathon demo belgesi — sentetik veridir, gerçek bir işlem değildir.</div>
+</div>
+<script>document.getElementById("d").textContent = new Date().toLocaleDateString("tr-TR");</script>
+</body>
+</html>

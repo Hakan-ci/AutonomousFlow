@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutonomousFlow — MVP</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <strong>AutonomousFlow</strong>
+      <span>Sipariş → Teslim → Kontrol → Stok → Müşteri</span>
+    </div>
+    <div id="kpis" class="kpis"></div>
+    <button id="reset" title="Demo verisini sıfırla">↺ Demoyu sıfırla</button>
+  </header>
+
+  <main>
+    <section class="chats">
+      <div class="pane" data-pane="merchant">
+        <h2>🏪 Mehmet Bey <small>işletme sahibi + ekip</small></h2>
+        <div class="msgs"></div>
+        <div class="chips"></div>
+        <form><button type="button" class="mic" title="Sesli not modu">🎤</button><input placeholder="Mesaj yazın…"><button>Gönder</button></form>
+      </div>
+      <div class="pane" data-pane="supplier">
+        <h2>🚚 Ahmet Toptan <small>tedarikçi · simüle</small></h2>
+        <div class="msgs"></div>
+        <div class="chips"></div>
+        <form><input placeholder="Tedarikçi olarak yazın…"><button>Gönder</button></form>
+      </div>
+      <div class="pane" data-pane="customer">
+        <h2>🙋 Zeynep H. <small>müşteri</small></h2>
+        <div class="msgs"></div>
+        <div class="chips"></div>
+        <form><input placeholder="Müşteri olarak yazın…"><button>Gönder</button></form>
+      </div>
+    </section>
+
+    <section class="dash">
+      <div class="card"><h3>Canlı döngü</h3><ol id="events" class="events"></ol></div>
+      <div class="card"><h3>Mutabakat</h3><div id="recon"></div></div>
+      <div class="card"><h3>Stok <small>güven seviyesiyle</small></h3><table id="stock"></table></div>
+      <div class="card"><h3>Siparişler & rezervasyonlar</h3><div id="orders"></div></div>
+      <div class="card"><h3>Tedarikçi karnesi</h3><table id="suppliers"></table></div>
+    </section>
+  </main>
+
+  <footer id="modes"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
